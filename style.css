@@ -1,0 +1,443 @@
+body {
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+}
+
+.colour {
+  background-color: rgb(231, 236, 240);
+}
+
+.colour2 {
+  background-color: rgb(240, 245, 250);
+}
+
+/* Nav css Start */
+.back-video {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+}
+
+.vi {
+  height: 100vh;
+}
+
+.header {
+  position: fixed;
+}
+
+.ullia li a {
+  color: white;
+}
+
+/* Nav css End */
+.dcard {
+  height: 50px;
+  width: 300px;
+  margin-left: 155px;
+  margin-bottom: 20px;
+  background-color: #eff1dd;
+  border: 1px solid #fff;
+  position: absolute;
+  margin-top: -30px;
+}
+
+.cimg {
+  height: 40px;
+  width: 250px;
+  margin-left: 85px;
+  margin-bottom: 20px;
+  background-color: #eff1db;
+  border: 1px solid #fff;
+  position: absolute;
+  margin-top: -30px;
+}
+
+.ba {
+  margin-right: 150px;
+  height: 50px;
+  width: 200px;
+  border: 0px;
+  background-color: rgb(165, 130, 84);
+}
+
+/* Slider1 css */
+.slider {
+  position: relative;
+  max-width: 800px;
+  margin: 50px auto;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-top: -500px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  transition: opacity 1s;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  display: block;
+}
+
+/* Text overlay */
+.caption {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* Arrows */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+  user-select: none;
+}
+
+.next {
+  right: 0;
+}
+
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+
+
+/* Hero section */
+/* .sli{
+      margin-top: -200px;
+    } */
+.hero {
+  position: relative;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 1s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+/* Dark overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+/* Content on top of background */
+.content {
+  z-index: 1;
+}
+
+h1 {
+  font-size: 3em;
+  letter-spacing: 2px;
+}
+
+.para {
+  margin-top: 10px;
+  font-size: 1.2em;
+  color: #ddd;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
+
+/* Slider1 css end */
+/* Slider css */
+swiper-container {
+  width: 100%;
+  height: 100%;
+}
+
+swiper-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+swiper-slide img {
+  display: block;
+  width: 100%;
+}
+
+/* Slider2 css end */
+
+/* Slider3 css */
+.mySwiper {
+  width: 100%;
+  height: 100%;
+}
+
+.ss {
+  text-align: center;
+  font-size: 18px;
+  /* background: #444; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ss img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Slider3 css end */
+
+
+/* destination page css */
+.search {
+  height: 50px;
+  width: 1000px;
+  border: 1px solid;
+  background-color: white;
+}
+
+.tsearch {
+  position: absolute;
+  margin-top: -150px;
+  margin-left: 200px;
+}
+
+.sa {
+  padding-top: 5px;
+  margin-left: 100px;
+}
+
+/* sliderd1 css start*/
+.mySwiper {
+  width: 100%;
+  height: 100%;
+}
+
+
+.ss .hs {
+  display: block;
+  width: 100;
+  height: 50px;
+  object-fit: cover;
+  margin-top: 40px;
+}
+
+/* sliderd1 css end*/
+/* card css start */
+.me {
+  height: 200px;
+  width: 430px;
+  border: 1px solid;
+  background-color: white;
+  position: relative;
+  margin-top: -20px;
+  margin-left: 23px;
+  padding-left: 10px;
+  padding-top: 10px;
+}
+
+.brown {
+  color: brown;
+}
+
+/* card css end */
+/* slider3d css start */
+
+swiper-container {
+  width: 100%;
+  height: 100%;
+}
+
+swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card {
+  height: 100%;
+  width: 100%;
+}
+
+.footer {
+  position: relative;
+}
+
+/* slider3d css end */
+
+/* offers page css */
+.imghead {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  z-index: -1;
+}
+
+.mem {
+  height: 280px;
+  width: 430px;
+  border: 1px solid white;
+  background-color: white;
+  position: relative;
+  margin-top: -20px;
+  margin-left: 23px;
+  padding-left: 10PX;
+  box-shadow: 0px 8px 20px rgb(214, 213, 213);
+}
+
+.but {
+
+  height: 50px;
+  width: 150px;
+  background-color: rgb(177, 133, 50);
+  border-color: rgb(177, 133, 50);
+
+}
+
+.a {
+  margin-left: 120px;
+  color: rgb(177, 133, 50);
+  ;
+}
+
+.offer::after {
+  content: '';
+  height: 1px;
+  width: 70px;
+  background-color: black;
+  position: absolute;
+  margin-top: 27px;
+  right: 69%;
+}
+
+.off::before {
+  content: '';
+  height: 1px;
+  width: 70px;
+  background-color: black;
+  position: absolute;
+  margin-top: 27px;
+  right: 27%;
+}
+
+.op {
+  margin-top: 530px;
+  margin-left: 150px;
+  color: white;
+  font-family: serif;
+  font-size: 55px;
+}
+
+.p::before {
+  content: '';
+  height: 1px;
+  width: 80px;
+  background-color: white;
+  position: absolute;
+  margin-top: 40px;
+  right: 85%;
+}
+
+
+
+/* Booking page css */
+
+
+.booking-box {
+  background: white;
+  /* max-width: 400px; */
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(26, 25, 25, 0.2);
+}
+.bb {
+  margin: 100px auto;
+}
+.fa-brands{
+  color: rgb(165, 130, 84);
+  font-size: larger;
+}
+
+.booking-box label {
+  display: block;
+  margin-top: 10px;
+}
+
+.booking-box input,
+.booking-box select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.booking-box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background-color: rgb(165, 130, 84);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.book{
+  height: 90%;
+  width: 100%;
+}
